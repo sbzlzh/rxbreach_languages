@@ -205,6 +205,7 @@ russian.role.NU7_SF_Specialist = "Мобильный Специалист НЮ-7
 -- russian.role.GAMMA13_QRT_Medic = "Gamma-13 QRT 医疗兵"
 --老UIU
 russian.UIU = "Отдел Необычных Происшествий"
+-- russian.UIU_SID = "UIU-间谍情报部门"
 russian.role.UIU_Soldier = "Солдат ОНП"
 russian.role.UIU_Commander = "Командир ОНП"
 russian.role.UIU_Specialist = "Специалист ОНП"
@@ -287,6 +288,7 @@ russian.role.UNGOC_Support = "Солдат Поддержки БСГОК"
 -- russian.role.UNGOC_Sup_Commander = "GOC支援小队 指挥官"
 --\"P\"部门
 -- russian.PD = "\"P\"部门"
+-- russian.PD_055 = "P-055 \"钢铁\" 分遣队"
 -- russian.role.PD_Soldier = "P-055 \"钢铁\" 士兵"
 -- russian.role.PD_Specialist = "P-055 \"钢铁\" 作战专家"
 -- russian.role.PD_Jugg = "P-055 \"钢铁\" 重装"
