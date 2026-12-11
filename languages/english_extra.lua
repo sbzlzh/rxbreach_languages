@@ -366,6 +366,8 @@ english.event_more_heavy_weapon_desc = "Weapon lockers in HCZ, the Entrance Zone
 -- english.event_mtf_ready_desc = "设施内的MTF人员在落锤教官多日的训练下，体质有了明显的提升，再加上新的战斗制服，他们已经做好了已经挑战的准备..."
 -- english.event_classd_run = "跑？"
 -- english.event_classd_run_desc = "因为Site-19科研部门对D级人员进行违规实验，部分D级的腿部异常的发达，能在极短时间内爆发出强大的力量，但有部分D级人员报告自己的心脏有点疼"
+-- english.event_cheap_american_weapon = "廉价的美式武器"
+-- english.event_cheap_american_weapon_desc = "一批M16A4被送达设施，部分用于提供给安保部门使用，部分则放置在轻收容旧式武器库内，据传这是设施主管从一位神秘人手中以极低价格买下的"
 -- english.event_poor_qrt = "收缩阵线"
 -- english.event_poor_qrt_desc = "因近期Site-19资金紧张，设施主管外出。安全主管不得不收缩外围的防线，多余的QRT队员将会自动刚来支援，因此让CI有了可乘之机"
 -- english.event_second_chance = "你们的第二次机会"
@@ -507,6 +509,8 @@ english.abilities_meg_ntf_5k_desc = "You gain Level 6 recoil reduction and a Lev
 -- english.abilities_uiu_prt_electric_trap_desc = "在瞄准的位置放置一个电击陷阱，能够对触发陷阱的目标造成麻痹"
 -- english.abilities_uiu_prt_tears_gas = "\"泪人\"气体"
 -- english.abilities_uiu_prt_tears_gas_desc = "投掷出装有一种混合未知物质气体的烟雾弹，该种烟雾能在短时间内使吸入者模糊视力并丧失战斗力"
+-- english.abilities_uiu_prt_flashbang = "奇术无效化闪光弹"
+-- english.abilities_uiu_prt_flashbang_desc = "掷出一枚奇术闪光弹，能让被致盲的SCP暂时无法攻击和无法使用部分技能。"
 -- 事件技能
 -- english.abilities_name_fakestrong = "抱摔?"
 -- english.abilities_fakestrong = "你应该可以抱摔他人?"
@@ -696,6 +700,9 @@ english.archives_cat_stories = "Stories"
 english.archives_cat_entities = "Entities"
 english.archives_cat_weapons = "Weapons"
 english.archives_cat_events = "Events"
+-- english.archives_disclaimer = "内容纯属虚构，仅对玩家了解MIO服背景设定，完善轻RP游玩体验用"
+-- english.archives_disclaimer_title = "免责声明"
+-- english.archives_disclaimer_body = "本档案室中的一切组织、人物、地名与事件均为架空虚构，如有雷同纯属巧合。请勿将虚构内容与现实中的国家、政党、军队、宗教或任何组织对号入座。"
 english.archives_events_multislot = "Crossover-Slot Events"
 english.archives_events_untyped = "Uncategorized"
 -- F2 角色解锁条件
@@ -707,6 +714,18 @@ english.f2_unlock_both = "Unlock: Level %d and %d rebirth(s)"
 --GRUCI 信息终端冷却
 -- english.gruci_device_scan_cd = "骇入设备正在冷却中"
 -- english.gruci_device_suppress_cd = "斯克兰顿现实稳定锚正在冷却中"
+--O4 呼叫MTF超时
+-- english.o4_mtf_timeout = "已超时"
+-- 物品介绍（类名 → 介绍文本，例：chinese.item_desc["item_medkit"] = "..."）
+-- english.item_desc = {}
+-- english.item_desc["br_holster"] = "可用于拖拽尸体"
+-- english.item_desc["weapon_cqc"] = "卸掉目标武器或给目标戴手铐"
+-- english.item_desc["item_screwdriver"] = "可以撬开某些东西"
+-- english.item_desc["item_knife"] = "一次性的简易小刀，精准且致命"
+-- english.item_desc["ritual_paper"] = "用于召唤深红之王的仪式纸"
+-- english.item_desc["item_radio_ar"] = "呼叫AR救援无人机"
+-- english.item_desc["breach_keycard_surface_access"] = "一次性的权限卡，可以打开A和B大门"
+-- english.item_desc["cw_kk_rx_stim"] = "LMB - 治疗别人 / R + LMB - 治疗自己"
 -- 武器名字
 -- english.weaponry = {}
 -- english.weaponry["breach_keycard_1"] = "一级权限卡"
