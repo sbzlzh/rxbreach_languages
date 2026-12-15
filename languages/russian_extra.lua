@@ -370,8 +370,10 @@ BREACH.Descriptions.russian = BREACH.Descriptions.russian or {}
 -- russian.event_cheap_american_weapon_desc = "一批M16A4被送达设施，部分用于提供给安保部门使用，部分则放置在轻收容旧式武器库内，据传这是设施主管从一位神秘人手中以极低价格买下的"
 -- russian.event_poor_qrt = "收缩阵线"
 -- russian.event_poor_qrt_desc = "因近期Site-19资金紧张，设施主管外出。安全主管不得不收缩外围的防线，多余的QRT队员将会自动刚来支援，因此让CI有了可乘之机"
--- russian.event_second_chance = "你们的第二次机会"
--- russian.event_second_chance_desc = "伦理道德委员迫使议会通过了一项决议，该项决议允许D级人员在危机情况时被铐住并送到MTF武装室变成临时战斗人员，武装室内的装具最多供7名人员使用。除了胖D"
+-- russian.event_science_force = "科研力量"
+-- russian.event_science_force_desc = "因为设施武装力量短缺，科研人员可以前往MTF武装室换装成为临时战斗人员"
+-- russian.event_drugs_stolen = "药物流出"
+-- russian.event_drugs_stolen_desc = "由于药物监管的不利，大量医疗物资被设施员工拿走"
 --二阶段
 -- russian.event_the_fourth_scp = "第四个SCP"
 -- russian.event_the_fourth_scp_desc = "侦测到设施内某个收容间出现了未知能量波动那是...一个SCP!"
@@ -726,6 +728,7 @@ BREACH.Descriptions.russian = BREACH.Descriptions.russian or {}
 -- russian.item_desc["item_radio_ar"] = "呼叫AR救援无人机"
 -- russian.item_desc["breach_keycard_surface_access"] = "一次性的权限卡，可以打开A和B大门"
 -- russian.item_desc["cw_kk_rx_stim"] = "LMB - 治疗别人 / R + LMB - 治疗自己"
+-- russian.item_desc["item_radio_ar"] = "呼叫AR救援无人机"
 -- 武器名字
 -- russian.weaponry = {}
 -- russian.weaponry["breach_keycard_1"] = "一级权限卡"

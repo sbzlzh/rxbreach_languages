@@ -358,7 +358,7 @@ russian.role.ClsssD_stronug = "Стероидный Класс-Д"
 russian.role.caishen = "Цай-Шэнь Бог"
 -- russian.role.UNGOC_Evaluator = "GOC 实地评估特工"
 -- russian.role.GRUCI_Maynard = "乔治·梅纳德博士"
--- russian.role.Arrested_CISpy = "被捕的CI间谍"
+-- russian.role.Captured_CISpy = "被捕的CI间谍"
 --MIO教派
 -- russian.MIO_CULT = "MIO之神教派"
 -- russian.role.mio_grunt = "MIO之神教派 教徒"
@@ -1419,7 +1419,7 @@ BREACH.Descriptions.russian[role.ClsssD_stronug] = "Вы - Стероидный 
 BREACH.Descriptions.russian[role.caishen] = "Вы - Бог Богатства\n\nВ этот праздничный день приносите удачу окружающим!\n\nВыполняйте свою особую роль и влияйте на ход событий!"
 -- BREACH.Descriptions.russian[role.UNGOC_Evaluator] = "你是GOC-实地评估特工\n根据上级指示，你被指派到该设施评估危险情况\n评估设备被放在了办公区的某个位置\n你需要评估设施内的情况,并根据评估结果,呼叫相应的支援"
 -- BREACH.Descriptions.russian[role.GRUCI_Maynard] = "你是乔治·梅纳德博士\n\n提前得知基金会计划的你回到设施，带领反抗者进行战斗\n必要时到办公区用自己的电脑呼叫护送组撤离"
--- BREACH.Descriptions.russian[role.Arrested_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
+-- BREACH.Descriptions.russian[role.Captured_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
 --事件专属支援
 --UIU收容小组
 BREACH.Descriptions.russian[role.UIU_Control_Grunt] = "Вы - Солдат Содержания ОНП\n\nСлушайтесь своего Командира и помогайте Фонду в повторном содержании SCP и стабилизации ситуации на объекте!"
