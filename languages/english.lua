@@ -358,7 +358,7 @@ english.role.ClsssD_stronug = "Strong? Class-D"
 english.role.caishen = "God of Wealth"
 english.role.UNGOC_Evaluator = "GOC Assessment Agent"
 english.role.GRUCI_Maynard = "Dr. George Maynard"
--- english.role.Arrested_CISpy = "被捕的CI间谍"
+-- english.role.Captured_CISpy = "被捕的CI间谍"
 --MIO教派
 english.MIO_CULT = "Mio Derp Cult"
 english.role.mio_grunt = "Mio Derp Cult Airhead"
@@ -1419,7 +1419,7 @@ BREACH.Descriptions.english[role.ClsssD_stronug] = "You are Strong? Class-D\n\nY
 BREACH.Descriptions.english[role.caishen] = "You are the God of Wealth\n\nAs this festive season arrives, bring good fortune to others!"
 BREACH.Descriptions.english[role.UNGOC_Evaluator] = "You are a GOC Field Assessment Agent.\nAccording to orders from your superiors, you have been assigned to this facility to assess the danger level.\nThe assessment equipment has been placed somewhere in the Entrance Zone.\nYou need to evaluate the situation inside the facility and, based on the assessment results, call for the appropriate support."
 BREACH.Descriptions.english[role.GRUCI_Maynard] = "You are Dr. George Maynard\n\nHaving learned of the Foundation's plans in advance, you have returned to the facility to lead the resistance in battle.\nWhen necessary, go to the Entrance Zone and use your computer to call for the escort team's evacuation."
--- BREACH.Descriptions.english[role.Arrested_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
+-- BREACH.Descriptions.english[role.Captured_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
 --事件专属支援
 --UIU收容小组
 BREACH.Descriptions.english[role.UIU_Control_Grunt] = "You are a UIU Containment Team - Member\n\nFollow the team leader's commands to help the Foundation contain SCPs and stabilize the situation in the facility"

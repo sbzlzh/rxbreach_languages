@@ -358,7 +358,7 @@ traditional.role.ClsssD_stronug = "強壯? D級人員"
 traditional.role.caishen = "財神爺"
 traditional.role.UNGOC_Evaluator = "GOC 實地評估特工"
 -- traditional.role.GRUCI_Maynard = "乔治·梅纳德博士"
--- traditional.role.Arrested_CISpy = "被捕的CI间谍"
+-- traditional.role.Captured_CISpy = "被捕的CI间谍"
 --MIO教派
 traditional.MIO_CULT = "MIO之神教派"
 traditional.role.mio_grunt = "MIO之神教派 教徒"
@@ -1419,7 +1419,7 @@ BREACH.Descriptions.traditional[role.ClsssD_stronug] = "你是強壯? D級人員
 BREACH.Descriptions.traditional[role.caishen] = "你是財神爺\n\n至此佳節，為他人帶去好運吧！"
 BREACH.Descriptions.traditional[role.UNGOC_Evaluator] = "你是GOC-實地評估特工\n根據上級指示，你被指派到該設施評估危險情況\n評估裝置被放在了辦公區的某個位置\n你需要評估設施內的情況,並根據評估結果,呼叫相應的支援"
 -- BREACH.Descriptions.traditional[role.GRUCI_Maynard] = "你是乔治·梅纳德博士\n\n提前得知基金会计划的你回到设施，带领反抗者进行战斗\n必要时到办公区用自己的电脑呼叫护送组撤离"
--- BREACH.Descriptions.traditional[role.Arrested_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
+-- BREACH.Descriptions.traditional[role.Captured_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
 --事件專屬支援
 --UIU收容小組
 BREACH.Descriptions.traditional[role.UIU_Control_Grunt] = "你是UIU收容小組 - 組員\n\n聽從組長的指揮幫助基金會收容SCP,穩定設施內的情況"
