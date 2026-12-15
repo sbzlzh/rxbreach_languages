@@ -358,7 +358,7 @@ chinese.role.ClsssD_stronug = "强壮? D级人员"
 chinese.role.caishen = "财神爷"
 chinese.role.UNGOC_Evaluator = "GOC 实地评估特工"
 chinese.role.GRUCI_Maynard = "乔治·梅纳德博士"
-chinese.role.Arrested_CISpy = "被捕的CI间谍"
+chinese.role.Captured_CISpy = "被捕的CI间谍"
 --MIO教派
 chinese.MIO_CULT = "MIO之神教派"
 chinese.role.mio_grunt = "MIO之神教派 教徒"
@@ -1419,7 +1419,7 @@ BREACH.Descriptions.chinese[role.ClsssD_stronug] = "你是强壮? D级人员\n\n
 BREACH.Descriptions.chinese[role.caishen] = "你是财神爷\n\n至此佳节，为他人带去好运吧！"
 BREACH.Descriptions.chinese[role.UNGOC_Evaluator] = "你是GOC-实地评估特工\n根据上级指示，你被指派到该设施评估危险情况\n评估设备被放在了办公区的某个位置\n你需要评估设施内的情况,并根据评估结果,呼叫相应的支援"
 BREACH.Descriptions.chinese[role.GRUCI_Maynard] = "你是乔治·梅纳德博士\n\n提前得知基金会计划的你回到设施，带领反抗者进行战斗\n必要时到办公区用自己的电脑呼叫护送组撤离"
-BREACH.Descriptions.chinese[role.Arrested_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
+BREACH.Descriptions.chinese[role.Captured_CISpy] = "你是一名CI间谍\n不幸地是你被基金会发现抓了起来\n但你在被抓之前获取了一份重要情报\n这份情报对CI和基金会都有重要意义\n想办法逃出设施"
 --事件专属支援
 --UIU收容小组
 BREACH.Descriptions.chinese[role.UIU_Control_Grunt] = "你是UIU收容小组 - 组员\n\n听从组长的指挥帮助基金会收容SCP,稳定设施内的情况"
