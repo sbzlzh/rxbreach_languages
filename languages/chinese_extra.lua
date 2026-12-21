@@ -92,12 +92,19 @@ chinese.point_not_completed = "你需要先占领前一个点"
 --galRX对话内容和选项
 --对话人员
 chinese.grup_pilot = "P部门 飞行员"
+chinese.gruci_pilot = "救援小队 飞行员"
+chinese.gruci_heli_hint = "还在设施内的同志们，赶快离开设施，我们在D门停机坪附近等你们"
 chinese.grup_btr = "P部门 BTR驾驶员"
+chinese.santa_sled = "圣诞老人的雪橇"
 --GRUP飞行员内容
 chinese.grup_pilot_start = "什么事？同志"
 chinese.grup_pilot_confirmleave = "还有其他同志在设施内部，真的要现在离开吗？"
 chinese.grup_pilot_leaving = "明白了，同志"
 chinese.grup_hint_others = "已经提醒其他同志了"
+-- 圣诞老人雪橇内容
+chinese.santa_sled_start = "哦，圣诞老人。您有什么事情吗？"
+chinese.santa_sled_leave = "那我们走吧！"
+chinese.santa_sled_stay = "时间还早，我们再多待一会吧"
 --通用结束
 chinese.normal_end = "一会儿见"
 --GRUP飞行员选项
@@ -304,6 +311,7 @@ chinese.event_style_4_rhd = "RHD服"
 chinese.event_style_4_bz = "白藏服"
 --子类型——其他事件
 chinese.event_style_5_accident = "事故"
+chinese.event_style_5_holiday = "节日"
 chinese.event_style_5_5k = "5K"
 --子类型——大事件
 chinese.event_style_6_5k = "SCP-5K"
@@ -323,6 +331,10 @@ chinese.event0_nothing = "无事发生"
 chinese.event0_nothing_desc = "没有任何事件在此发生"
 chinese.event_caishen_xinchun = "财神到!"
 chinese.event_caishen_xinchun_desc = "新春佳节，SCP-CN-█████ \"财神\"降临在Site-19中为所有人带来欢乐和幸福"
+chinese.event_scp2536_tree = "SCP-2536正在派送礼物"
+chinese.event_scp2536_tree_desc = "SCP-2536现在会随机出现在设施内的人员附近，它会给所有人派送礼物！"
+chinese.event_santa_sled = "圣诞老人雪橇专线"
+chinese.event_santa_sled_desc = "圣诞老人恰好路过这里，他察觉这里发生了收容失效，他决定保护一些好孩子，并让这些好孩子跟他一起去送礼物！"
 chinese.event_woa32 = "从前的罪恶 一"
 chinese.event_woa32_desc = "WOA-32突破了二部的收容措施，来到了设施的主要区域。它会追踪开启对讲机的人员，小心!"
 --开场事件
@@ -521,9 +533,15 @@ chinese.abilities_classd_run_weird_desc = "短暂提升速度，不过可能会�
 -- 节日技能
 chinese.abilities_caishen = "财源滚滚"
 chinese.abilities_caishen_desc = "给予他人财富"
+chinese.abilities_santaclaus = "你是个好孩子吗？"
+chinese.abilities_santaclaus_desc = "检查对方是否是个好孩子（有没有击杀），如果没有击杀就是好孩子否则就是坏孩子"
 -- 普通提示
 chinese.hint_uiu_overload_device_damaged = "\"万能钥匙\"设备已损坏"
 chinese.hint_no_more_weapon_provided = "没有更多武器提供了..."
+chinese.hint_gift_opener = "不要太贪心，圣诞树下一次会再给你带来礼物的哦"
+-- 话语
+chinese.words_santaclaus_goodkid = "真是个好孩子，这顶帽子给你了，跟我去送礼物吧！"
+chinese.words_santaclaus_badkid = "坏孩子，你如果你要跟我走，我也不会拒接，但我不会保护你..."
 -- 体力
 chinese.stamina = "我需要喘口气"
 chinese.stamina_to_melee = "我没有力气挥动武器了"
@@ -729,6 +747,8 @@ chinese.item_desc["item_radio_ar"] = "呼叫AR救援无人机"
 chinese.item_desc["breach_keycard_surface_access"] = "一次性的权限卡，可以打开A和B大门"
 chinese.item_desc["cw_kk_rx_stim"] = "LMB - 治疗别人 / R + LMB - 治疗自己"
 chinese.item_desc["item_radio_ar"] = "LMB - 呼叫AR救援无人机 / RMB - 从AR救援无人机撤离"
+chinese.item_desc["item_santa_goodkid_coin"] = "一枚金光闪闪的硬币，看起来会值不少钱"
+chinese.item_desc["item_santa_badkid_coin"] = "一枚廉价的旧铜币，多少值点钱"
 -- 武器名字
 chinese.weaponry = {}
 chinese.weaponry["breach_keycard_1"] = "一级权限卡"
@@ -870,3 +890,7 @@ chinese.weaponry["weapon_ar_energysword"] = "能量光刃"
 chinese.weaponry["breach_keycard_guard_special"] = "2级警卫特殊访问卡"
 chinese.weaponry["breach_keycard_surface_access"] = "地表通行卡"
 chinese.weaponry["cw_kk_rx_stim"] = "激素手枪"
+chinese.weaponry["item_santa_goodkid_coin"] = "\"好孩子\"硬币"
+chinese.weaponry["item_santa_badkid_coin"] = "\"坏孩子\"硬币"
+--PoS-9装置重启
+chinese.pos9_reboot = "PoS-9装置已重启，耐久恢复25%"
