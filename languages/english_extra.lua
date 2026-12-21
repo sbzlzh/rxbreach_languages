@@ -92,12 +92,19 @@ english.point_not_completed = "You must capture the previous point first"
 --galRX对话内容和选项
 --对话人员
 english.grup_pilot = "\"P\" Department Pilot"
+-- english.gruci_pilot = "救援小队 飞行员"
+-- english.gruci_heli_hint = "还在设施内的同志们，赶快离开设施，我们在D门停机坪附近等你们"
 english.grup_btr = "\"P\" Department BTR Driver"
+-- english.santa_sled = "圣诞老人的雪橇"
 --GRUP飞行员内容
 english.grup_pilot_start = "What is it, comrade?"
 english.grup_pilot_confirmleave = "There are still other comrades inside the facility. Are you sure you want to leave now?"
 english.grup_pilot_leaving = "Understood, comrade"
 english.grup_hint_others = "Other comrades have been notified"
+-- 圣诞老人雪橇内容
+-- english.santa_sled_start = "哦，圣诞老人。您有什么事情吗？"
+-- english.santa_sled_leave = "那我们走吧！"
+-- english.santa_sled_stay = "时间还早，我们再多待一会吧"
 --通用结束
 english.normal_end = "See you later"
 --GRUP飞行员选项
@@ -304,6 +311,7 @@ english.event_style_4_rhd = "RHD"
 english.event_style_4_bz = "BaiZang"
 --子类型——其他事件
 english.event_style_5_accident = "Accident"
+-- english.event_style_5_holiday = "节日"
 english.event_style_5_5k = "5K"
 --子类型——大事件
 english.event_style_6_5k = "5K"
@@ -323,6 +331,10 @@ english.event0_nothing = "Nothing Happened"
 english.event0_nothing_desc = "Nothing happened here."
 english.event_caishen_xinchun = "The God of Wealth Has Arrived!"
 english.event_caishen_xinchun_desc = "During the Spring Festival, SCP-CN-█████\n\"God of Wealth\" descended on Site-19 to\nbring joy."
+-- english.event_scp2536_tree = "SCP-2536正在派送礼物"
+-- english.event_scp2536_tree_desc = "SCP-2536现在会随机出现在设施内的人员附近，它会给所有人派送礼物！"
+-- english.event_santa_sled = "圣诞老人雪橇专线"
+-- english.event_santa_sled_desc = "圣诞老人恰好路过这里，他察觉这里发生了收容失效，他决定保护一些好孩子，并让这些好孩子跟他一起去送礼物！"
 english.event_woa32 = "Sins of the Past, Part One"
 english.event_woa32_desc = "WoA-32 has breached Tactical Response\nDivision II containment and reached the\nfacility's main area. It attacks anyone at\nrandom. Remain alert."
 --开场事件
@@ -521,9 +533,15 @@ english.abilities_meg_ntf_5k_desc = "You gain Level 6 recoil reduction and a Lev
 -- 节日技能
 -- english.abilities_caishen = "财源滚滚"
 -- english.abilities_caishen_desc = "给予他人财富"
+-- english.abilities_santaclaus = "你是个好孩子吗？"
+-- english.abilities_santaclaus_desc = "检查对方是否是个好孩子（有没有击杀），如果没有击杀就是好孩子否则就是坏孩子"
 -- 普通提示
 -- english.hint_uiu_overload_device_damaged = "\"万能钥匙\"设备已损坏"
 -- english.hint_no_more_weapon_provided = "没有更多武器提供了..."
+-- english.hint_gift_opener = "不要太贪心，圣诞树下一次会再给你带来礼物的哦"
+-- 话语
+-- english.words_santaclaus_goodkid = "真是个好孩子，这顶帽子给你了，跟我去送礼物吧！"
+-- english.words_santaclaus_badkid = "坏孩子，你如果你要跟我走，我也不会拒接，但我不会保护你..."
 -- 体力
 english.stamina = "I need to catch my breath."
 english.stamina_to_melee = "I don't have the strength to swing my weapon anymore."
@@ -729,6 +747,8 @@ english.f2_unlock_both = "Unlock: Level %d and %d rebirth(s)"
 -- english.item_desc["breach_keycard_surface_access"] = "一次性的权限卡，可以打开A和B大门"
 -- english.item_desc["cw_kk_rx_stim"] = "LMB - 治疗别人 / R + LMB - 治疗自己"
 -- english.item_desc["item_radio_ar"] = "呼叫AR救援无人机"
+-- english.item_desc["item_santa_goodkid_coin"] = "一枚金光闪闪的硬币，看起来会值不少钱"
+-- english.item_desc["item_santa_badkid_coin"] = "一枚廉价的旧铜币，多少值点钱"
 -- 武器名字
 -- english.weaponry = {}
 -- english.weaponry["breach_keycard_1"] = "一级权限卡"
@@ -870,3 +890,7 @@ english.f2_unlock_both = "Unlock: Level %d and %d rebirth(s)"
 -- english.weaponry["breach_keycard_guard_special"] = "2级警卫特殊访问卡"
 -- english.weaponry["breach_keycard_surface_access"] = "地表通行卡"
 -- english.weaponry["cw_kk_rx_stim"] = "激素手枪"
+-- english.weaponry["item_santa_goodkid_coin"] = "\"好孩子\"硬币"
+-- english.weaponry["item_santa_badkid_coin"] = "\"坏孩子\"硬币"
+--PoS-9装置重启
+-- english.pos9_reboot = "PoS-9装置已重启，耐久恢复25%"

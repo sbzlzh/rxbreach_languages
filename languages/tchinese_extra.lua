@@ -92,12 +92,19 @@ traditional.point_not_completed = "你需要先佔領前一個點"
 --galRX對話內容和選項
 --對話人員
 traditional.grup_pilot = "GRU-P 飛行員"
+-- traditional.gruci_pilot = "救援小队 飞行员"
+-- traditional.gruci_heli_hint = "还在设施内的同志们，赶快离开设施，我们在D门停机坪附近等你们"
 traditional.grup_btr = "GRU-P BTR駕駛員"
+-- traditional.santa_sled = "圣诞老人的雪橇"
 --GRUP飛行員內容
 traditional.grup_pilot_start = "什麼事？同志"
 traditional.grup_pilot_confirmleave = "還有其他同志在設施內部，真的要現在離開嗎？"
 traditional.grup_pilot_leaving = "明白了，同志"
 traditional.grup_hint_others = "已經提醒其他同志了"
+-- 圣诞老人雪橇内容
+-- traditional.santa_sled_start = "哦，圣诞老人。您有什么事情吗？"
+-- traditional.santa_sled_leave = "那我们走吧！"
+-- traditional.santa_sled_stay = "时间还早，我们再多待一会吧"
 --通用結束
 traditional.normal_end = "一會兒見"
 --GRUP飛行員選項
@@ -304,6 +311,7 @@ traditional.event_description = "事件介紹:"
 -- traditional.event_style_4_bz = "白藏服"
 --子类型——其他事件
 -- traditional.event_style_5_accident = "事故"
+-- traditional.event_style_5_holiday = "节日"
 -- traditional.event_style_5_5k = "5K"
 --子类型——大事件
 -- traditional.event_style_6_5k = "SCP-5K"
@@ -323,6 +331,10 @@ traditional.event0_nothing = "無事發生"
 traditional.event0_nothing_desc = "沒有任何事件在此發生"
 traditional.event_caishen_xinchun = "財神到!"
 traditional.event_caishen_xinchun_desc = "新春佳節，SCP-CN-█████ \"財神\"降臨在Site-19中為所有人帶來歡樂和幸福"
+-- traditional.event_scp2536_tree = "SCP-2536正在派送礼物"
+-- traditional.event_scp2536_tree_desc = "SCP-2536现在会随机出现在设施内的人员附近，它会给所有人派送礼物！"
+-- traditional.event_santa_sled = "圣诞老人雪橇专线"
+-- traditional.event_santa_sled_desc = "圣诞老人恰好路过这里，他察觉这里发生了收容失效，他决定保护一些好孩子，并让这些好孩子跟他一起去送礼物！"
 traditional.event_woa32 = "從前的罪惡 一"
 traditional.event_woa32_desc = "WOA-32突破了二部的收容措施，來到了設施的主要區域。它會隨機攻擊任何人，小心!"
 --開場事件
@@ -521,9 +533,15 @@ traditional.event_scp1440_desc = "SCP-1440已被MTF NU-22 \"火箭俠\"送抵\n�
 -- 节日技能
 -- traditional.abilities_caishen = "财源滚滚"
 -- traditional.abilities_caishen_desc = "给予他人财富"
+-- traditional.abilities_santaclaus = "你是个好孩子吗？"
+-- traditional.abilities_santaclaus_desc = "检查对方是否是个好孩子（有没有击杀），如果没有击杀就是好孩子否则就是坏孩子"
 -- 普通提示
 -- traditional.hint_uiu_overload_device_damaged = "\"万能钥匙\"设备已损坏"
 -- traditional.hint_no_more_weapon_provided = "没有更多武器提供了..."
+-- traditional.hint_gift_opener = "不要太贪心，圣诞树下一次会再给你带来礼物的哦"
+-- 话语
+-- traditional.words_santaclaus_goodkid = "真是个好孩子，这顶帽子给你了，跟我去送礼物吧！"
+-- traditional.words_santaclaus_badkid = "坏孩子，你如果你要跟我走，我也不会拒接，但我不会保护你..."
 -- 体力
 -- traditional.stamina = "我需要喘口气"
 -- traditional.stamina_to_melee = "我没有力气挥动武器了"
@@ -729,6 +747,8 @@ traditional.event_scp1440_desc = "SCP-1440已被MTF NU-22 \"火箭俠\"送抵\n�
 -- traditional.item_desc["breach_keycard_surface_access"] = "一次性的权限卡，可以打开A和B大门"
 -- traditional.item_desc["cw_kk_rx_stim"] = "LMB - 治疗别人 / R + LMB - 治疗自己"
 -- traditional.item_desc["item_radio_ar"] = "呼叫AR救援无人机"
+-- traditional.item_desc["item_santa_goodkid_coin"] = "一枚金光闪闪的硬币，看起来会值不少钱"
+-- traditional.item_desc["item_santa_badkid_coin"] = "一枚廉价的旧铜币，多少值点钱"
 -- 武器名字
 -- traditional.weaponry = {}
 -- traditional.weaponry["breach_keycard_1"] = "一级权限卡"
@@ -870,3 +890,7 @@ traditional.event_scp1440_desc = "SCP-1440已被MTF NU-22 \"火箭俠\"送抵\n�
 -- traditional.weaponry["breach_keycard_guard_special"] = "2级警卫特殊访问卡"
 -- traditional.weaponry["breach_keycard_surface_access"] = "地表通行卡"
 -- traditional.weaponry["cw_kk_rx_stim"] = "激素手枪"
+-- traditional.weaponry["item_santa_goodkid_coin"] = "\"好孩子\"硬币"
+-- traditional.weaponry["item_santa_badkid_coin"] = "\"坏孩子\"硬币"
+--PoS-9装置重启
+-- traditional.pos9_reboot = "PoS-9装置已重启，耐久恢复25%"
