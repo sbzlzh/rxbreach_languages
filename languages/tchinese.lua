@@ -2286,6 +2286,7 @@ traditional.scp049_cured3_desc = "SCP-049-2 的生命值提高至原角色的 2.
 --尸群线
 traditional.scp049_zombies = "妙手回春"
 traditional.scp049_zombies_desc = "復活時間縮短 1 秒。即使不是你擊殺的目標，只要剛死不久也能復活。"
+traditional.scp049_zombies_desc = "復活時間縮短 1 秒。即使不是你擊殺的目標，只要剛死不久也能復活。"
 traditional.scp049_unity1 = "醫病同心 I"
 traditional.scp049_unity1_desc = "復活次數增加 1 次，附近的 SCP-049-2 每 3 秒恢復 1 點生命值。"
 traditional.scp049_unity2 = "醫病同心 II"
