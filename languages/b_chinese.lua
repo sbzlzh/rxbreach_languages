@@ -1425,7 +1425,7 @@ BREACH.Descriptions.b_chinese[role.caishen] = "你是财神爷\n\n至此佳节�
 BREACH.Descriptions.b_chinese[role.UNGOC_Evaluator] = "你是UN ESF评估特工\n根据上级指示，你被指派到该设施评估危险情况\n评估设备被放在了办公区的某个位置\n你需要评估黑山内的情况,并根据评估结果,呼叫相应的支援"
 BREACH.Descriptions.b_chinese[role.GRUCI_Maynard] = "你是乔治·梅纳德博士\n\n提前得知黑山基地计划的你回到黑山，带领反抗者进行战斗\n必要时到办公区用自己的电脑呼叫护送组撤离"
 BREACH.Descriptions.b_chinese[role.Captured_CISpy] = "你是一名ELS间谍\n不幸地是你被黑山发现抓起来蹲笆篱子了\n但你在被抓之前获取了一份重要情报\n这份情报对双方都有重要意义\n想办法逃出设施"
-BREACH.Descriptions.b_chinese[role.SantaClaus] = "你是 圣诞老人\n你正好经过这里，所以你打算停留一段时间\n看看能不能找几个\"好孩子\"帮你送礼物\n当然如果有其他人想跟你从雪橇离开，你也不会拒绝"
+BREACH.Descriptions.b_chinese[role.SantaClaus] = "你是 - 圣诞老人\n你正好经过这里，所以你打算停留一段时间\n看看能不能找几个\"好孩子\"帮你送礼物\n当然如果有其他人想跟你从雪橇离开，你也不会拒绝"
 --事件专属支援
 --UIU收容小组
 BREACH.Descriptions.b_chinese[role.UIU_Control_Grunt] = "你是HECU收容小组 - 组员\n\n听从组长的指挥帮助黑山收容Xen,稳定设施内的情况"
@@ -1692,7 +1692,7 @@ b_chinese.roundend_5k_610 = "血肉昌盛 腐根滋长"
 b_chinese.roundend_5k_1440 = "破烂常伴汝身"
 b_chinese.roundend_5k_sts = "核辐射下的秘密"
 b_chinese.roundend_5k_foundation = "就不给你们免费鸡蛋乐乐"
-b_chinese.roundend_5k_lockdownfail = "黑山封锁失败"
+b_chinese.roundend_5k_lockdownfail = "黑山基地封锁失败"
 b_chinese.roundend_5k_sh_win = "希望的大鹅蛋"
 --结束回合显示的东西
 b_chinese.ending_tp_to_unknown_loc = "传送到未知位置."
@@ -2623,7 +2623,7 @@ b_chinese.f2_ntf = "黑山特遣部队 皎洁之狐是一支特种黑山特遣�
 b_chinese.f2_nu7 = "黑山特遣部队 战锤是一支营级规模的特遣队，其中战锤特种大队的特战营的A连被秘密部署在黑山基地的附近[详细位置未知]，他们主要负责在黑山处于极端危险时进行武力支援,帮助黑山扫清一切外部威胁，他们的任务通常由在设施内的O4指挥官指派"
 b_chinese.f2_chaos = "ELS武装部队是从黑山基地分裂出去的一个组织，在1924年由一伙携带数个XEN物品叛变的黑山人员所建立，他们认为黑山对XEN的处理方式是不正确的，XEN应该被用于帮助人类进步而不是固执地收容它们。近年来该组织与新生的USSR特殊武装部队关系亲密"
 --P-055 \"钢铁\" 分遣队
-b_chinese.f2_gru = "苏联解体之后，格鲁乌A部门也随之消散。但在新时代的浪潮中，新的国际共运在帷幕之下悄然进行。\n格鲁乌A部门中一部分仍然拥有红色思想的成员，他们并没有选择加入ELS或其他组织，他们选择重建格鲁乌A，而这个新的组织/部队将名称改为USSR特殊武装部队（全称：苏联特殊武装部队)，意图与腐朽的GRU和GRU-A划清界限。\n历经数年的发展，USSR特殊武装部队的实力不容小觑，尤其是他们独特的\"空泡\"技术和\"超传\"技术，使其能够在全球范围内建立基地，如同一个幽灵一样扎根在黑山基地无法触及的地方\n(部分设定为服务器自设)\n\n特别鸣谢：屑堡垒"
+b_chinese.f2_gru = "苏联解体之后，格鲁乌A部门也随之消散。但在新时代的浪潮中，新的国际共运在帷幕之下悄然进行...\n\n格鲁乌A部门中一部分仍然拥有红色思想的成员，他们并没有选择归入俄罗斯或其他组织，他们选择重建她，而这个新生的组织/部队将名称改为USSR特殊武装联盟，意图与腐朽的GRU和GRU-A划清界限。\n\"钢铁\" 分遣队是联盟中的最重要的武装力量，他们主要职责通常是突袭敌对目标的基地，以及区域防守。他们拥有较为强大的火力，可以压制敌人的攻击。得益于\"超传\"技术，他们可以乘坐改装过的特殊载具快速部署到目标区域附近。\n\n图标特别鸣谢：屑堡垒"
 --P-035 \"近卫\" 分遣队
 b_chinese.f2_gru_guard = "一支由6人组成的近卫小组,任务为接应并掩护黑山设施内的其他USSR分遣队安全撤离"
 --P-422 \"传送石\" 分遣队
